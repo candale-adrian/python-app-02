@@ -4,7 +4,7 @@ metadata:
   name: python-app-02
   description: Python app that displays time named python-app-02 and environment dev.
   annotations:
-    github.com/project-slug: candaleadrian/python-app-02
+    github.com/project-slug: candale-adrian/python-app-02
     backstage.io/techdocs-ref: dir:.
 spec:
   type: service
